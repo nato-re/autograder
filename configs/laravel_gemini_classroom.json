@@ -1,0 +1,27 @@
+{
+  "name": "Laravel Gemini Classroom",
+  "description": "Grade Laravel projects with Gemini API, persist to CSV and Classroom",
+  "fetch": {
+    "type": "classroom",
+    "temp_dir": "tmp/autograder"
+  },
+  "evaluate": {
+    "type": "gemini",
+    "project_type": "Laravel",
+    "model_name": "gemini-2.0-flash",
+    "file_filter": {
+      "type": "laravel"
+    }
+  },
+  "grade": {
+    "type": "composite",
+    "strategies": [
+      {
+        "type": "csv",
+        "report_path": "reports/laravel_gemini_grading.csv"
+      }
+
+    ]
+  }
+}
+

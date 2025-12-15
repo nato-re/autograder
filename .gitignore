@@ -1,0 +1,12 @@
+venv
+reports
+__pycache__
+logs
+tmp
+.env
+.pytest_cache
+.coverage
+htmlcov
+.DS_Store
+.idea
+.vscode

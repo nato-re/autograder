@@ -1,0 +1,34 @@
+# Core dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Google services
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-api-python-client>=2.100.0
+google-genai>=0.2.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Optional: YAML and TOML config support
+pyyaml>=6.0
+tomli>=2.0.0; python_version < "3.11"
+tomli-w>=1.0.0; python_version < "3.11"
+
+# File handling (optional but recommended)
+python-magic>=0.4.27; sys_platform != "win32"
+python-magic-bin>=0.4.14; sys_platform == "win32"
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+httpx>=0.25.0  # For testing FastAPI
+
+# Development
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
